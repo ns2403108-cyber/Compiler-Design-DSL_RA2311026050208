@@ -1,0 +1,6 @@
+output/out
+output/out.s
+compiler
+src/parser.tab.*
+src/lex.yy.*
+src/*.o

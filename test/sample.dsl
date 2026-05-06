@@ -1,0 +1,6 @@
+int a = 10;
+int b = 20;
+int c = a + b * 2;
+int d = c - 5;
+print c;
+print d;
